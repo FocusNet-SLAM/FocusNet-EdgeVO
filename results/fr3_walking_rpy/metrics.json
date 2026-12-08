@@ -1,0 +1,26 @@
+{
+  "sequence": "rgbd_dataset_freiburg3_walking_rpy",
+  "frames": 867,
+  "elapsed_s": 31.56856987500032,
+  "mean_latency_ms": 36.221561458462844,
+  "p95_latency_ms": 41.035823500806146,
+  "skipped_frames": 26,
+  "raw_matches": 343464,
+  "depth_consistent_matches": 202037,
+  "total_pnp_inliers": 162649,
+  "pnp_inlier_ratio": 0.8050456104574905,
+  "mean_reprojection_rmse_px": 1.1348902169437636,
+  "total_purged_dynamic_outliers": 7884,
+  "trajectory_evaluation": {
+    "available": true,
+    "matched_poses": 865,
+    "coverage": 0.9976931949250288,
+    "ate_rmse_m": 0.4239185866317034,
+    "ate_mean_m": 0.38284098069163225,
+    "ate_median_m": 0.3434781511018305,
+    "ate_max_m": 0.905102005644165,
+    "rpe_translation_rmse_m_per_step": 0.019587497276919046,
+    "rpe_rotation_rmse_deg_per_step": 0.5389808825829677,
+    "rpe_samples": 864
+  }
+}

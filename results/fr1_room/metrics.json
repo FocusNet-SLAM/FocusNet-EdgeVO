@@ -1,0 +1,26 @@
+{
+  "sequence": "rgbd_dataset_freiburg1_room",
+  "frames": 1362,
+  "elapsed_s": 48.819925374999,
+  "mean_latency_ms": 35.554411194002476,
+  "p95_latency_ms": 41.100207999988925,
+  "skipped_frames": 0,
+  "raw_matches": 533541,
+  "depth_consistent_matches": 483610,
+  "total_pnp_inliers": 413426,
+  "pnp_inlier_ratio": 0.8548747958065384,
+  "mean_reprojection_rmse_px": 1.10005703789622,
+  "total_purged_dynamic_outliers": 13941,
+  "trajectory_evaluation": {
+    "available": true,
+    "matched_poses": 1362,
+    "coverage": 1.0,
+    "ate_rmse_m": 0.3339876421293896,
+    "ate_mean_m": 0.30782497928034147,
+    "ate_median_m": 0.2717603485511308,
+    "ate_max_m": 0.6709587166357802,
+    "rpe_translation_rmse_m_per_step": 0.007529323743159468,
+    "rpe_rotation_rmse_deg_per_step": 0.4060937307386643,
+    "rpe_samples": 1361
+  }
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "focusnet-edgevo"
+version = "0.1.0"
+description = "A Lightweight RGB-D Visual SLAM System with CNN-Based Dynamic Feature Masking for Resource-Constrained Environments"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Madhu Sudan M P", email = "madhusudan.mp@jssstuniv.in"},
+    {name = "Sudarshan Patil Kulkarni", email = "sudarshan_pk@jssstuniv.in"},
+    {name = "Aprameya C V", email = "aprameyacv01@gmail.com"},
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "opencv-python>=4.8.0",
+    "scipy>=1.10.0",
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

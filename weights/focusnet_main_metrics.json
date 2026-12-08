@@ -1,0 +1,70 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.6745076072749807,
+      "precision": 0.2905147961632512,
+      "recall": 0.42809971363685256,
+      "f1": 0.3461363480660921,
+      "iou": 0.20928953100900755,
+      "true_positive_pixels": 421876,
+      "false_positive_pixels": 1030291,
+      "false_negative_pixels": 563586
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3153201323836596,
+      "precision": 0.412642740881759,
+      "recall": 0.2608614030779472,
+      "f1": 0.3196493008149491,
+      "iou": 0.19022773101470725,
+      "true_positive_pixels": 257069,
+      "false_positive_pixels": 365913,
+      "false_negative_pixels": 728393
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.151216196480082,
+      "precision": 0.4230830928014477,
+      "recall": 0.40948509430094715,
+      "f1": 0.41617304825419704,
+      "iou": 0.26276421663077687,
+      "true_positive_pixels": 403532,
+      "false_positive_pixels": 550257,
+      "false_negative_pixels": 581930
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0091950902298314,
+      "precision": 0.45696132993499017,
+      "recall": 0.2388778055368954,
+      "f1": 0.3137446980071504,
+      "iou": 0.18606002165648391,
+      "true_positive_pixels": 235405,
+      "false_positive_pixels": 279748,
+      "false_negative_pixels": 750057
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.9125992833678402,
+      "precision": 0.3056538074449942,
+      "recall": 0.4792219283950066,
+      "f1": 0.3732463633069317,
+      "iou": 0.22944246435845214,
+      "true_positive_pixels": 472255,
+      "false_positive_pixels": 1072810,
+      "false_negative_pixels": 513207
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8373712514763447,
+      "precision": 0.6035801321865785,
+      "recall": 0.25836308249328743,
+      "f1": 0.36184013245315466,
+      "iou": 0.2208820638458275,
+      "true_positive_pixels": 254607,
+      "false_positive_pixels": 167221,
+      "false_negative_pixels": 730855
+    }
+  ]
+}
